@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${titulo}">Intranet Local</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="/">
+            🏥 Portal PSRM
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Plataforma Moodle</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Políticas de TI</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-5">
+                    <h2 class="card-title text-primary mb-3" th:text="${titulo}">Título Padrão</h2>
+                    <p class="card-text lead text-secondary" th:text="${mensagem}">Mensagem de boas-vindas.</p>
+
+                    <hr class="my-4">
+
+                    <h5 class="mb-4 text-muted">Acessos Rápidos</h5>
+                    <div class="row text-center">
+                        <div class="col-md-4 mb-3">
+                            <div class="p-4 border rounded bg-white shadow-sm h-100">
+                                <h6 class="text-dark">Educação Permanente</h6>
+                                <p class="small text-muted">Acesse os cursos e treinamentos.</p>
+                                <a href="#" class="btn btn-outline-primary btn-sm w-100">Acessar</a>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="p-4 border rounded bg-white shadow-sm h-100">
+                                <h6 class="text-dark">Documentos Institucionais</h6>
+                                <p class="small text-muted">Normas, diretrizes e IA.</p>
+                                <a href="#" class="btn btn-outline-primary btn-sm w-100">Consultar</a>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="p-4 border rounded bg-white shadow-sm h-100">
+                                <h6 class="text-dark">Suporte Técnico</h6>
+                                <p class="small text-muted">Infraestrutura e redes.</p>
+                                <a href="#" class="btn btn-outline-primary btn-sm w-100">Abrir Chamado</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
